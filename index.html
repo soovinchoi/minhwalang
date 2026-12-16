@@ -6,6 +6,27 @@
 <title>민화랑 — 이연경 민화</title>
 <meta name="claude:search" content="Portfolio website for a Korean folk painting (minhwa) artist, in Korean by default with an English switch. Visitors browse paintings by series in a gallery with a full-screen viewer, learn what each traditional symbol means, read the artist's biography and exhibitions, and send a commission or purchase inquiry. Cobalt blue and white with a rainbow saekdong stripe.">
 <meta name="description" content="Yeon Kyeong Lee — Korean folk painter (Minhwa) from Busan. Chaekgado, birds and flowers, butterflies and auspicious symbols painted in mineral pigments on hanji.">
+<link rel="artifact-thumbnail" href="img/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#1d3fa6">
+<link rel="canonical" href="https://www.minhwalang.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="민화랑 MinhwaLang">
+<meta property="og:title" content="민화랑 — 이연경 민화 | Yeon Kyeong Lee">
+<meta property="og:description" content="상징과 소망의 그림, 민화. 부산의 민화 작가 이연경의 작품을 만나보세요. Korean folk paintings by Yeon Kyeong Lee.">
+<meta property="og:url" content="https://www.minhwalang.com/">
+<meta property="og:image" content="https://www.minhwalang.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="민화랑 이연경 — 행복의 무늬 나비 그림">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="민화랑 — 이연경 민화 | Yeon Kyeong Lee">
+<meta name="twitter:image" content="https://www.minhwalang.com/img/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Gugi&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -52,7 +73,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 .hero-txt{background:var(--cobalt-d);color:#fff;padding:clamp(36px,6vw,80px) clamp(20px,5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:22px}
 .hlogo{font-family:"Gugi",var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1;color:#fff}
 .hen{display:block;font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:500;font-size:clamp(18px,2vw,24px);letter-spacing:.02em;opacity:.85;margin-top:12px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02;font-weight:900}
+.hero h1{font-family:"Gugi",var(--serif);font-size:clamp(44px,6vw,78px);line-height:1.02;font-weight:400}
 .hero p{max-width:30em;margin:0;font-size:17px;opacity:.92}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;background:#fff;color:#14298a;border:0}
@@ -227,12 +248,12 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 .links{display:grid;gap:12px;margin-top:24px}
 .links a{display:flex;flex-direction:column;padding:16px 20px;border:1px solid var(--line);text-decoration:none}
 .links a span{font-size:13px;color:var(--mute)}.links a b{font-size:18px;font-weight:600}
-form{display:grid;gap:14px;background:var(--soft);padding:clamp(20px,3vw,32px)}
+form{position:relative;display:grid;gap:14px;background:var(--soft);padding:clamp(20px,3vw,32px)}
 label{display:grid;gap:6px;font-size:14px;font-weight:500}
 input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px;min-height:46px}
 textarea{min-height:130px;resize:vertical}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-form .btn{background:var(--cobalt);color:#fff;justify-self:start}
+form .btn{background:var(--cobalt);color:#fff;justify-self:start}form .btn:disabled{opacity:.6}
 #note{font-size:14px;color:var(--mute);margin:0}
 @media(max-width:760px){.contact .wrap,.two{grid-template-columns:1fr}}
 </style>
@@ -253,7 +274,8 @@ form .btn{background:var(--cobalt);color:#fff;justify-self:start}
     <label><span class="en">I'm interested in</span><span class="ko">문의 내용</span>
       <select id="f-topic"><option value="Purchasing a painting">Purchasing a painting · 작품 구매</option><option value="A commission">A commission · 주문 제작</option><option value="Minhwa classes">Minhwa classes · 민화 수업</option><option value="Exhibition / collaboration">Exhibition / collaboration · 전시 · 협업</option></select></label>
     <label><span class="en">Message</span><span class="ko">메시지</span><textarea id="f-msg" required></textarea></label>
-    <button class="btn" type="submit"><span class="en">Write email</span><span class="ko">이메일 작성</span></button>
+    <input id="f-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <button class="btn" id="f-send" type="submit"><span class="en">Send message</span><span class="ko">보내기</span></button>
     <p id="note" aria-live="polite"></p>
   </form>
 </div></section>
@@ -296,12 +318,12 @@ const W=[
 ["su-jip-fortune",1341,876,"수 : 집","Su : Jip — Fortune","wish","60 × 40 cm",M,"Its pair carries 福 (bok), blessings and good fortune, beside an endless knot — a home filled with luck.","짝을 이루는 작품에는 복을 뜻하는 福(복) 자와 매듭 문양을 담아, 복이 가득한 집을 그렸습니다."],
 ["flower-vase-haetae",479,1539,"화병도","Flower Vase with Guardian","vase","33 × 120 cm",M,"Peonies in every colour tower above a mythical guardian beast, a protector of the home.","오색 모란이 집을 지키는 상상의 수호 동물 위로 높이 피어 있습니다."],
 ["flower-vase-wealth",514,1550,"화병도","Flower Vase of Wealth","vase","33 × 120 cm",M,"A turquoise vase marked 富 (bu), wealth, overflows with peonies — the flower of riches and honour.","부(富) 자가 새겨진 청록 화병에 부귀의 꽃 모란이 가득 피었습니다."],
-["chaekgado-boudoir",825,1478,"책가도","Chaekgado — Silks and Ink","chaek","70 × 120 cm",M,"A contemporary chaekgado: silk robes, a candle, an inkstone and brush — the still life of a cultured life.","비단 옷과 촛대, 벼루와 붓이 놓인 현대적인 책가도. 교양 있는 삶의 정물입니다."],
-["chaekgado-scholar",662,1174,"책가도","Chaekgado — Scholar's Things","chaek","70 × 120 cm",M,"Pipes, a fan, stacked boxes and a blue-and-white vessel float on a soft sunset gradient.","곰방대와 부채, 쌓인 함과 청화 그릇이 노을빛 배경 위에 떠 있습니다."],
+["chaekgado-boudoir",662,1174,"책가도","Chaekgado — Silks and Ink","chaek","70 × 120 cm",M,"A contemporary chaekgado: silk robes, a candle, an inkstone and brush — the still life of a cultured life.","비단 옷과 촛대, 벼루와 붓이 놓인 현대적인 책가도. 교양 있는 삶의 정물입니다."],
+["chaekgado-scholar",825,1478,"책가도","Chaekgado — Scholar's Things","chaek","70 × 120 cm",M,"Pipes, a fan, stacked boxes and a blue-and-white vessel float on a soft sunset gradient.","곰방대와 부채, 쌓인 함과 청화 그릇이 노을빛 배경 위에 떠 있습니다."],
 ["chaekgado-baduk",863,1417,"책가도","Chaekgado — Baduk Board","chaek","45 × 70 cm",M,"Patterned books, scrolls, coral and a baduk (go) board: learning, leisure and a long, rich life.","문양 책갑과 두루마리, 산호, 바둑판. 배움과 여유, 풍요로운 삶을 담았습니다."],
 ["chaekgado-peacock",864,1418,"책가도","Chaekgado — Peacock Feather","chaek","45 × 70 cm",M,"A peacock feather — symbol of high office — rises from a vase among books and peonies.","높은 관직을 상징하는 공작 깃털이 책과 모란 사이 화병에 꽂혀 있습니다."],
-["vase-peony-ramie",825,1236,"화병도","Blue Peony Bottle","vase","37 × 50 cm",R,"A blue-and-white bottle with a single peony branch, painted on the soft weave of ramie.","모란 한 가지가 그려진 청화 병. 모시의 결 위에 그렸습니다."],
-["moon-jar-ramie",1066,1600,"화병도","Blue Vine Jar","vase","37 × 50 cm",R,"A full-bodied jar wrapped in scrolling vines and flowers — endless growth and continuity.","덩굴과 꽃무늬로 감싼 항아리. 끝없이 이어지는 번영을 뜻합니다."],
+["vase-peony-ramie",1066,1600,"화병도","Blue Peony Bottle","vase","37 × 50 cm",R,"A blue-and-white bottle with a single peony branch, painted on the soft weave of ramie.","모란 한 가지가 그려진 청화 병. 모시의 결 위에 그렸습니다."],
+["moon-jar-ramie",825,1236,"화병도","Blue Vine Jar","vase","37 × 50 cm",R,"A full-bodied jar wrapped in scrolling vines and flowers — endless growth and continuity.","덩굴과 꽃무늬로 감싼 항아리. 끝없이 이어지는 번영을 뜻합니다."],
 ["birds-flowers-pair",862,1440,"화조도","Birds and Flowers — The Pair","bird","45 × 60 cm",M,"Two doves rest together beneath peonies and a butterfly — a wish for a loving, harmonious couple.","모란과 나비 아래 함께 앉은 한 쌍의 새. 금슬 좋은 부부를 기원합니다."],
 ["birds-flowers-flight",862,1438,"화조도","Birds and Flowers — In Flight","bird","45 × 60 cm",M,"One bird swoops down to meet another among pink, blue and violet peonies.","분홍, 파랑, 보랏빛 모란 사이로 내려앉는 새가 짝을 만납니다."],
 ["birds-flowers-pheasants",822,1502,"화조도","Birds and Flowers — Pheasants","bird","44 × 70 cm",M,"Long-tailed pheasants beside a scholar's rock and vermilion peonies.","괴석과 붉은 모란 곁의 꼬리 긴 새 한 쌍."],
@@ -374,12 +396,23 @@ document.addEventListener("contextmenu",e=>e.preventDefault());
 document.addEventListener("dragstart",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
 $("lang").onclick=()=>setLang(root.dataset.lang==="en"?"ko":"en");
 
-$("form").addEventListener("submit",e=>{
+$("form").addEventListener("submit",async e=>{
   e.preventDefault();
-  const sub=encodeURIComponent(`[MinhwaLang] ${$("f-topic").value} — ${$("f-name").value}`);
-  const body=encodeURIComponent(`${$("f-msg").value}\n\n${$("f-name").value}\n${$("f-email").value}`);
-  location.href=`mailto:minhwalang.lee@gmail.com?subject=${sub}&body=${body}`;
-  $("note").textContent=root.dataset.lang==="ko"?"이메일 앱이 열리지 않으면 minhwalang.lee@gmail.com 으로 직접 보내 주세요.":"If your email app didn't open, please write directly to minhwalang.lee@gmail.com.";
+  const ko=root.dataset.lang==="ko",n=$("note"),b=$("f-send");
+  if($("f-hp").value)return;
+  b.disabled=true;n.style.color="";n.textContent=ko?"보내는 중…":"Sending…";
+  const data={name:$("f-name").value,email:$("f-email").value,topic:$("f-topic").value,message:$("f-msg").value,_subject:`[민화랑 웹사이트] ${$("f-topic").value} — ${$("f-name").value}`,_replyto:$("f-email").value,_template:"table"};
+  try{
+    const r=await fetch("https://formsubmit.co/ajax/minhwalang.lee@gmail.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||j.success==="false"||j.success===false)throw 0;
+    $("form").reset();n.style.color="#1d7a3a";
+    n.textContent=ko?"메시지가 전송되었습니다. 감사합니다! 이메일로 답변 드리겠습니다.":"Thank you! Your message has been sent. Yeon Kyeong will reply by email.";
+  }catch(_){
+    n.style.color="var(--red)";
+    n.textContent=ko?"전송에 실패했습니다. minhwalang.lee@gmail.com 으로 직접 이메일을 보내 주세요.":"Sorry, the message couldn't be sent. Please email minhwalang.lee@gmail.com directly.";
+  }
+  b.disabled=false;
 });
 }
 </script>
